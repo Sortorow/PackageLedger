@@ -1,0 +1,15 @@
+# ビルド成果物
+bin/
+obj/
+artifacts/
+publish/
+TestResults/
+
+# IDE・利用者固有の設定
+.vs/
+*.user
+*.suo
+
+# スナップショット（個人の環境情報を含むためコミットしない）
+snapshots/
+*.snapshot.json
