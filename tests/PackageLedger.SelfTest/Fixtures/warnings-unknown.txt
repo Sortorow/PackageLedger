@@ -1,0 +1,2 @@
+インストールされているパッケージはどのソースからも利用できません: 架空のアプリ
+Das installierte Paket ist in keiner Quelle vorhanden: Fabrikam
