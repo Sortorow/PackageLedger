@@ -1,0 +1,31 @@
+{
+  "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
+  "CreationDate": "2026-01-02T00:00:00.000-00:00",
+  "Sources": [
+    {
+      "Packages": [
+        { "PackageIdentifier": "Contoso.Same", "Version": "1.0.0" },
+        { "PackageIdentifier": "Contoso.Updated", "Version": "1.1.0" },
+        { "PackageIdentifier": "Contoso.Added", "Version": "0.9.0" }
+      ],
+      "SourceDetails": {
+        "Argument": "https://example.com/winget",
+        "Identifier": "Example.Winget",
+        "Name": "winget",
+        "Type": "Microsoft.PreIndexed.Package"
+      }
+    },
+    {
+      "Packages": [
+        { "PackageIdentifier": "Contoso.Moved", "Version": "5.0.0" }
+      ],
+      "SourceDetails": {
+        "Argument": "https://example.com/other",
+        "Identifier": "Example.Other",
+        "Name": "other-source",
+        "Type": "Microsoft.Rest"
+      }
+    }
+  ],
+  "WinGetVersion": "1.30.320"
+}

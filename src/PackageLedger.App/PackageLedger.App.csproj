@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>PackageLedger</AssemblyName>
+    <RootNamespace>PackageLedger.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- 単一ファイル発行のとき、WPFのネイティブDLLもexeに含めて単体で起動できるようにする -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PackageLedger.Core\PackageLedger.Core.csproj" />
+  </ItemGroup>
+</Project>

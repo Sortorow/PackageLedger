@@ -1,0 +1,11 @@
+{
+  "Sources": [
+    {
+      "Packages": [{ "PackageIdentifier": "Contoso.NoDetails", "Version": "1.0" }]
+    },
+    {
+      "Packages": [{ "PackageIdentifier": "Contoso.NoName" }],
+      "SourceDetails": { "Identifier": "Example.NoName" }
+    }
+  ]
+}

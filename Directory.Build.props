@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <!-- 通常のビルドと発行で packages.lock.json の内容が変わらないよう、RIDを共通で宣言する -->
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <!-- 有効だと発行時だけ解析用のNuGetパッケージが暗黙に追加され、ロックファイルと食い違う -->
+    <EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+    <!-- デバッグ情報はexeに含め、ビルドした人のローカルパスは残さない -->
+    <DebugType>embedded</DebugType>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+  </PropertyGroup>
+</Project>

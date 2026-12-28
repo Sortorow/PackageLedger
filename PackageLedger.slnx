@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PackageLedger.App/PackageLedger.App.csproj" />
+    <Project Path="src/PackageLedger.Core/PackageLedger.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PackageLedger.SelfTest/PackageLedger.SelfTest.csproj" />
+  </Folder>
+</Solution>
