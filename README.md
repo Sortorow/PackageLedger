@@ -66,6 +66,7 @@ dotnet run --project tests/PackageLedger.SelfTest
 ```
 
 自己テストは架空のデータを使うため、wingetやVSCodeを呼び出しません。失敗があると終了コードが1になります。
+プルリクエストごとに、GitHub Actionsでビルド、自己テスト、単一ファイル発行を確認します。
 
 | フォルダ | 内容 |
 | --- | --- |
@@ -75,3 +76,7 @@ dotnet run --project tests/PackageLedger.SelfTest
 
 - 外部のNuGetパッケージは使っていません。
 - C#のコードはclang-formatで整形しています。clang-formatは生文字列リテラル（`"""`）を壊すため、使わないでください。
+
+## ライセンス
+
+[MIT License](LICENSE)
